@@ -1,0 +1,364 @@
+﻿id,stable_key,block_id,order,title,status,path,previous,next
+B01-C01,cultura-minera-recursos-y-sociedad--minerales-en-la-vida-cotidiana,B01,1,Minerales en la vida cotidiana,preliminary,curriculum/B01/C01.md,,B01-C02
+B01-C02,cultura-minera-recursos-y-sociedad--diferencia-entre-mineral-roca-mena-y-recurso,B01,2,"Diferencia entre mineral, roca, mena y recurso",preliminary,curriculum/B01/C02.md,B01-C01,B01-C03
+B01-C03,cultura-minera-recursos-y-sociedad--observacion-segura-de-rocas-para-ninas-y-ninos,B01,3,Observación segura de rocas para niñas y niños,preliminary,curriculum/B01/C03.md,B01-C02,B01-C04
+B01-C04,cultura-minera-recursos-y-sociedad--historia-de-la-mineria-mundial,B01,4,Historia de la minería mundial,preliminary,curriculum/B01/C04.md,B01-C03,B01-C05
+B01-C05,cultura-minera-recursos-y-sociedad--historia-y-territorios-mineros-de-chile,B01,5,Historia y territorios mineros de Chile,preliminary,curriculum/B01/C05.md,B01-C04,B01-C06
+B01-C06,cultura-minera-recursos-y-sociedad--cadena-de-valor-desde-exploracion-hasta-cierre,B01,6,Cadena de valor desde exploración hasta cierre,preliminary,curriculum/B01/C06.md,B01-C05,B01-C07
+B01-C07,cultura-minera-recursos-y-sociedad--mineria-metalica-y-no-metalica,B01,7,Minería metálica y no metálica,preliminary,curriculum/B01/C07.md,B01-C06,B01-C08
+B01-C08,cultura-minera-recursos-y-sociedad--recursos-criticos-y-transicion-energetica,B01,8,Recursos críticos y transición energética,preliminary,curriculum/B01/C08.md,B01-C07,B01-C09
+B01-C09,cultura-minera-recursos-y-sociedad--servicios-comunidades-y-empleo,B01,9,"Servicios, comunidades y empleo",preliminary,curriculum/B01/C09.md,B01-C08,B01-C10
+B01-C10,cultura-minera-recursos-y-sociedad--reciclaje-y-alternativas-a-extraccion,B01,10,Reciclaje y alternativas a extracción,preliminary,curriculum/B01/C10.md,B01-C09,B02-C01
+B02-C01,matematicas-fisica-y-quimica-aplicada--unidades-si-y-conversiones-de-tonelaje,B02,1,Unidades SI y conversiones de tonelaje,preliminary,curriculum/B02/C01.md,B01-C10,B02-C02
+B02-C02,matematicas-fisica-y-quimica-aplicada--geometria-y-trigonometria-en-levantamientos,B02,2,Geometría y trigonometría en levantamientos,preliminary,curriculum/B02/C02.md,B02-C01,B02-C03
+B02-C03,matematicas-fisica-y-quimica-aplicada--algebra-funciones-y-sistemas-de-ecuaciones,B02,3,"Álgebra, funciones y sistemas de ecuaciones",preliminary,curriculum/B02/C03.md,B02-C02,B02-C04
+B02-C04,matematicas-fisica-y-quimica-aplicada--calculo-diferencial-e-integral,B02,4,Cálculo diferencial e integral,preliminary,curriculum/B02/C04.md,B02-C03,B02-C05
+B02-C05,matematicas-fisica-y-quimica-aplicada--probabilidad-y-distribuciones,B02,5,Probabilidad y distribuciones,preliminary,curriculum/B02/C05.md,B02-C04,B02-C06
+B02-C06,matematicas-fisica-y-quimica-aplicada--estadistica-descriptiva-y-muestreo,B02,6,Estadística descriptiva y muestreo,preliminary,curriculum/B02/C06.md,B02-C05,B02-C07
+B02-C07,matematicas-fisica-y-quimica-aplicada--regresion-y-modelacion,B02,7,Regresión y modelación,preliminary,curriculum/B02/C07.md,B02-C06,B02-C08
+B02-C08,matematicas-fisica-y-quimica-aplicada--mecanica-de-solidos-y-fuerzas,B02,8,Mecánica de sólidos y fuerzas,preliminary,curriculum/B02/C08.md,B02-C07,B02-C09
+B02-C09,matematicas-fisica-y-quimica-aplicada--fluidos-y-balances,B02,9,Fluidos y balances,preliminary,curriculum/B02/C09.md,B02-C08,B02-C10
+B02-C10,matematicas-fisica-y-quimica-aplicada--termodinamica-y-transferencia-de-calor,B02,10,Termodinámica y transferencia de calor,preliminary,curriculum/B02/C10.md,B02-C09,B02-C11
+B02-C11,matematicas-fisica-y-quimica-aplicada--quimica-de-soluciones-y-reacciones,B02,11,Química de soluciones y reacciones,preliminary,curriculum/B02/C11.md,B02-C10,B02-C12
+B02-C12,matematicas-fisica-y-quimica-aplicada--balances-estequiometricos-y-de-masa,B02,12,Balances estequiométricos y de masa,preliminary,curriculum/B02/C12.md,B02-C11,B02-C13
+B02-C13,matematicas-fisica-y-quimica-aplicada--metodos-numericos-e-incertidumbre,B02,13,Métodos numéricos e incertidumbre,preliminary,curriculum/B02/C13.md,B02-C12,B03-C01
+B03-C01,mineralogia-cristalografia-y-petrologia--estructura-cristalina-y-propiedades-minerales,B03,1,Estructura cristalina y propiedades minerales,preliminary,curriculum/B03/C01.md,B02-C13,B03-C02
+B03-C02,mineralogia-cristalografia-y-petrologia--clasificacion-de-silicatos,B03,2,Clasificación de silicatos,preliminary,curriculum/B03/C02.md,B03-C01,B03-C03
+B03-C03,mineralogia-cristalografia-y-petrologia--sulfuros-oxidos-y-carbonatos,B03,3,"Sulfuros, óxidos y carbonatos",preliminary,curriculum/B03/C03.md,B03-C02,B03-C04
+B03-C04,mineralogia-cristalografia-y-petrologia--minerales-industriales-y-sales,B03,4,Minerales industriales y sales,preliminary,curriculum/B03/C04.md,B03-C03,B03-C05
+B03-C05,mineralogia-cristalografia-y-petrologia--identificacion-macroscopica-segura,B03,5,Identificación macroscópica segura,preliminary,curriculum/B03/C05.md,B03-C04,B03-C06
+B03-C06,mineralogia-cristalografia-y-petrologia--microscopia-y-difraccion-principios,B03,6,Microscopía y difracción: principios,preliminary,curriculum/B03/C06.md,B03-C05,B03-C07
+B03-C07,mineralogia-cristalografia-y-petrologia--rocas-igneas-y-magmatismo,B03,7,Rocas ígneas y magmatismo,preliminary,curriculum/B03/C07.md,B03-C06,B03-C08
+B03-C08,mineralogia-cristalografia-y-petrologia--rocas-sedimentarias-y-diagenesis,B03,8,Rocas sedimentarias y diagénesis,preliminary,curriculum/B03/C08.md,B03-C07,B03-C09
+B03-C09,mineralogia-cristalografia-y-petrologia--rocas-metamorficas-y-facies,B03,9,Rocas metamórficas y facies,preliminary,curriculum/B03/C09.md,B03-C08,B03-C10
+B03-C10,mineralogia-cristalografia-y-petrologia--alteracion-hidrotermal,B03,10,Alteración hidrotermal,preliminary,curriculum/B03/C10.md,B03-C09,B03-C11
+B03-C11,mineralogia-cristalografia-y-petrologia--texturas-minerales-y-asociaciones,B03,11,Texturas minerales y asociaciones,preliminary,curriculum/B03/C11.md,B03-C10,B03-C12
+B03-C12,mineralogia-cristalografia-y-petrologia--caracterizacion-petrografica-y-mineralogica,B03,12,Caracterización petrográfica y mineralógica,preliminary,curriculum/B03/C12.md,B03-C11,B03-C13
+B03-C13,mineralogia-cristalografia-y-petrologia--mineralogia-aplicada-al-procesamiento,B03,13,Mineralogía aplicada al procesamiento,preliminary,curriculum/B03/C13.md,B03-C12,B04-C01
+B04-C01,geologia-estructural-tectonica-y-yacimientos--tectonica-de-placas-y-cinturones-metalogenicos,B04,1,Tectónica de placas y cinturones metalogénicos,preliminary,curriculum/B04/C01.md,B03-C13,B04-C02
+B04-C02,geologia-estructural-tectonica-y-yacimientos--deformacion-fallas-y-pliegues,B04,2,"Deformación, fallas y pliegues",preliminary,curriculum/B04/C02.md,B04-C01,B04-C03
+B04-C03,geologia-estructural-tectonica-y-yacimientos--cartografia-geologica,B04,3,Cartografía geológica,preliminary,curriculum/B04/C03.md,B04-C02,B04-C04
+B04-C04,geologia-estructural-tectonica-y-yacimientos--estratigrafia-y-geocronologia,B04,4,Estratigrafía y geocronología,preliminary,curriculum/B04/C04.md,B04-C03,B04-C05
+B04-C05,geologia-estructural-tectonica-y-yacimientos--magmatismo-y-sistemas-hidrotermales,B04,5,Magmatismo y sistemas hidrotermales,preliminary,curriculum/B04/C05.md,B04-C04,B04-C06
+B04-C06,geologia-estructural-tectonica-y-yacimientos--procesos-de-concentracion-mineral,B04,6,Procesos de concentración mineral,preliminary,curriculum/B04/C06.md,B04-C05,B04-C07
+B04-C07,geologia-estructural-tectonica-y-yacimientos--yacimientos-de-porfidos-cupriferos,B04,7,Yacimientos de pórfidos cupríferos,preliminary,curriculum/B04/C07.md,B04-C06,B04-C08
+B04-C08,geologia-estructural-tectonica-y-yacimientos--depositos-epitermales-y-metales-preciosos,B04,8,Depósitos epitermales y metales preciosos,preliminary,curriculum/B04/C08.md,B04-C07,B04-C09
+B04-C09,geologia-estructural-tectonica-y-yacimientos--yacimientos-de-hierro,B04,9,Yacimientos de hierro,preliminary,curriculum/B04/C09.md,B04-C08,B04-C10
+B04-C10,geologia-estructural-tectonica-y-yacimientos--salares-y-depositos-evaporiticos,B04,10,Salares y depósitos evaporíticos,preliminary,curriculum/B04/C10.md,B04-C09,B04-C11
+B04-C11,geologia-estructural-tectonica-y-yacimientos--depositos-de-minerales-industriales-y-tierras-raras,B04,11,Depósitos de minerales industriales y tierras raras,preliminary,curriculum/B04/C11.md,B04-C10,B04-C12
+B04-C12,geologia-estructural-tectonica-y-yacimientos--modelos-conceptuales-de-yacimientos,B04,12,Modelos conceptuales de yacimientos,preliminary,curriculum/B04/C12.md,B04-C11,B04-C13
+B04-C13,geologia-estructural-tectonica-y-yacimientos--geologia-de-chile-y-contexto-andino,B04,13,Geología de Chile y contexto andino,preliminary,curriculum/B04/C13.md,B04-C12,B05-C01
+B05-C01,prospeccion-exploracion-y-campanas-geologicas--generacion-de-hipotesis-geologicas,B05,1,Generación de hipótesis geológicas,preliminary,curriculum/B05/C01.md,B04-C13,B05-C02
+B05-C02,prospeccion-exploracion-y-campanas-geologicas--recopilacion-y-revision-de-antecedentes,B05,2,Recopilación y revisión de antecedentes,preliminary,curriculum/B05/C02.md,B05-C01,B05-C03
+B05-C03,prospeccion-exploracion-y-campanas-geologicas--cartografia-y-reconocimiento-de-terreno-autorizado,B05,3,Cartografía y reconocimiento de terreno autorizado,preliminary,curriculum/B05/C03.md,B05-C02,B05-C04
+B05-C04,prospeccion-exploracion-y-campanas-geologicas--geoquimica-de-sedimentos-agua-y-roca,B05,4,"Geoquímica de sedimentos, agua y roca",preliminary,curriculum/B05/C04.md,B05-C03,B05-C05
+B05-C05,prospeccion-exploracion-y-campanas-geologicas--geofisica-magnetica-electrica-y-gravitatoria,B05,5,"Geofísica magnética, eléctrica y gravitatoria",preliminary,curriculum/B05/C05.md,B05-C04,B05-C06
+B05-C06,prospeccion-exploracion-y-campanas-geologicas--teledeteccion-de-alteraciones,B05,6,Teledetección de alteraciones,preliminary,curriculum/B05/C06.md,B05-C05,B05-C07
+B05-C07,prospeccion-exploracion-y-campanas-geologicas--planificacion-conceptual-de-campanas-de-exploracion,B05,7,Planificación conceptual de campañas de exploración,preliminary,curriculum/B05/C07.md,B05-C06,B05-C08
+B05-C08,prospeccion-exploracion-y-campanas-geologicas--sondajes-y-recuperacion-de-testigos-fundamentos,B05,8,Sondajes y recuperación de testigos: fundamentos,preliminary,curriculum/B05/C08.md,B05-C07,B05-C09
+B05-C09,prospeccion-exploracion-y-campanas-geologicas--registro-geologico-y-geotecnico,B05,9,Registro geológico y geotécnico,preliminary,curriculum/B05/C09.md,B05-C08,B05-C10
+B05-C10,prospeccion-exploracion-y-campanas-geologicas--muestreo-y-cadena-de-custodia,B05,10,Muestreo y cadena de custodia,preliminary,curriculum/B05/C10.md,B05-C09,B05-C11
+B05-C11,prospeccion-exploracion-y-campanas-geologicas--qa-qc-con-blancos-estandares-y-duplicados,B05,11,"QA/QC con blancos, estándares y duplicados",preliminary,curriculum/B05/C11.md,B05-C10,B05-C12
+B05-C12,prospeccion-exploracion-y-campanas-geologicas--gestion-de-bases-de-datos-de-exploracion,B05,12,Gestión de bases de datos de exploración,preliminary,curriculum/B05/C12.md,B05-C11,B05-C13
+B05-C13,prospeccion-exploracion-y-campanas-geologicas--interpretacion-integrada-y-revision-de-resultados,B05,13,Interpretación integrada y revisión de resultados,preliminary,curriculum/B05/C13.md,B05-C12,B05-C14
+B05-C14,prospeccion-exploracion-y-campanas-geologicas--permisos-comunidades-y-minimizacion-de-impactos,B05,14,"Permisos, comunidades y minimización de impactos",preliminary,curriculum/B05/C14.md,B05-C13,B06-C01
+B06-C01,geoestadistica-estimacion-y-evaluacion-de-recursos--poblacion-muestra-y-representatividad,B06,1,"Población, muestra y representatividad",preliminary,curriculum/B06/C01.md,B05-C14,B06-C02
+B06-C02,geoestadistica-estimacion-y-evaluacion-de-recursos--estadistica-de-leyes-minerales,B06,2,Estadística de leyes minerales,preliminary,curriculum/B06/C02.md,B06-C01,B06-C03
+B06-C03,geoestadistica-estimacion-y-evaluacion-de-recursos--desagrupamiento-y-sesgos,B06,3,Desagrupamiento y sesgos,preliminary,curriculum/B06/C03.md,B06-C02,B06-C04
+B06-C04,geoestadistica-estimacion-y-evaluacion-de-recursos--variogramas-y-continuidad-espacial,B06,4,Variogramas y continuidad espacial,preliminary,curriculum/B06/C04.md,B06-C03,B06-C05
+B06-C05,geoestadistica-estimacion-y-evaluacion-de-recursos--dominios-geologicos,B06,5,Dominios geológicos,preliminary,curriculum/B06/C05.md,B06-C04,B06-C06
+B06-C06,geoestadistica-estimacion-y-evaluacion-de-recursos--interpolacion-y-kriging,B06,6,Interpolación y kriging,preliminary,curriculum/B06/C06.md,B06-C05,B06-C07
+B06-C07,geoestadistica-estimacion-y-evaluacion-de-recursos--modelos-de-bloques,B06,7,Modelos de bloques,preliminary,curriculum/B06/C07.md,B06-C06,B06-C08
+B06-C08,geoestadistica-estimacion-y-evaluacion-de-recursos--simulacion-condicional-e-incertidumbre,B06,8,Simulación condicional e incertidumbre,preliminary,curriculum/B06/C08.md,B06-C07,B06-C09
+B06-C09,geoestadistica-estimacion-y-evaluacion-de-recursos--validacion-cruzada-y-reconciliacion,B06,9,Validación cruzada y reconciliación,preliminary,curriculum/B06/C09.md,B06-C08,B06-C10
+B06-C10,geoestadistica-estimacion-y-evaluacion-de-recursos--diferencia-entre-recursos-y-reservas,B06,10,Diferencia entre recursos y reservas,preliminary,curriculum/B06/C10.md,B06-C09,B06-C11
+B06-C11,geoestadistica-estimacion-y-evaluacion-de-recursos--clasificacion-segun-marcos-de-reporte-vigentes,B06,11,Clasificación según marcos de reporte vigentes,preliminary,curriculum/B06/C11.md,B06-C10,B06-C12
+B06-C12,geoestadistica-estimacion-y-evaluacion-de-recursos--cut-off-y-sensibilidad-economica,B06,12,Cut-off y sensibilidad económica,preliminary,curriculum/B06/C12.md,B06-C11,B06-C13
+B06-C13,geoestadistica-estimacion-y-evaluacion-de-recursos--comunicacion-transparente-de-incertidumbre,B06,13,Comunicación transparente de incertidumbre,preliminary,curriculum/B06/C13.md,B06-C12,B07-C01
+B07-C01,topografia-geodesia-y-sistemas-de-informacion-geografica--coordenadas-datums-y-proyecciones,B07,1,"Coordenadas, datums y proyecciones",preliminary,curriculum/B07/C01.md,B06-C13,B07-C02
+B07-C02,topografia-geodesia-y-sistemas-de-informacion-geografica--nivelacion-y-levantamiento-topografico,B07,2,Nivelación y levantamiento topográfico,preliminary,curriculum/B07/C02.md,B07-C01,B07-C03
+B07-C03,topografia-geodesia-y-sistemas-de-informacion-geografica--gnss-y-exactitud,B07,3,GNSS y exactitud,preliminary,curriculum/B07/C03.md,B07-C02,B07-C04
+B07-C04,topografia-geodesia-y-sistemas-de-informacion-geografica--estaciones-totales-principios,B07,4,Estaciones totales: principios,preliminary,curriculum/B07/C04.md,B07-C03,B07-C05
+B07-C05,topografia-geodesia-y-sistemas-de-informacion-geografica--modelos-digitales-del-terreno,B07,5,Modelos digitales del terreno,preliminary,curriculum/B07/C05.md,B07-C04,B07-C06
+B07-C06,topografia-geodesia-y-sistemas-de-informacion-geografica--sig-para-planificacion-y-permisos,B07,6,SIG para planificación y permisos,preliminary,curriculum/B07/C06.md,B07-C05,B07-C07
+B07-C07,topografia-geodesia-y-sistemas-de-informacion-geografica--cartografia-de-infraestructura,B07,7,Cartografía de infraestructura,preliminary,curriculum/B07/C07.md,B07-C06,B07-C08
+B07-C08,topografia-geodesia-y-sistemas-de-informacion-geografica--levantamiento-por-fotogrametria-autorizado,B07,8,Levantamiento por fotogrametría autorizado,preliminary,curriculum/B07/C08.md,B07-C07,B07-C09
+B07-C09,topografia-geodesia-y-sistemas-de-informacion-geografica--escaneo-laser-y-nubes-de-puntos,B07,9,Escaneo láser y nubes de puntos,preliminary,curriculum/B07/C09.md,B07-C08,B07-C10
+B07-C10,topografia-geodesia-y-sistemas-de-informacion-geografica--volumenes-y-control-de-avances,B07,10,Volúmenes y control de avances,preliminary,curriculum/B07/C10.md,B07-C09,B07-C11
+B07-C11,topografia-geodesia-y-sistemas-de-informacion-geografica--monitoreo-de-deformaciones,B07,11,Monitoreo de deformaciones,preliminary,curriculum/B07/C11.md,B07-C10,B07-C12
+B07-C12,topografia-geodesia-y-sistemas-de-informacion-geografica--control-de-calidad-espacial,B07,12,Control de calidad espacial,preliminary,curriculum/B07/C12.md,B07-C11,B08-C01
+B08-C01,mecanica-de-rocas-geotecnia-y-estabilidad--esfuerzos-deformaciones-y-resistencia,B08,1,"Esfuerzos, deformaciones y resistencia",preliminary,curriculum/B08/C01.md,B07-C12,B08-C02
+B08-C02,mecanica-de-rocas-geotecnia-y-estabilidad--propiedades-de-roca-intacta,B08,2,Propiedades de roca intacta,preliminary,curriculum/B08/C02.md,B08-C01,B08-C03
+B08-C03,mecanica-de-rocas-geotecnia-y-estabilidad--discontinuidades-y-macizo-rocoso,B08,3,Discontinuidades y macizo rocoso,preliminary,curriculum/B08/C03.md,B08-C02,B08-C04
+B08-C04,mecanica-de-rocas-geotecnia-y-estabilidad--clasificaciones-geomecanicas-y-limites,B08,4,Clasificaciones geomecánicas y límites,preliminary,curriculum/B08/C04.md,B08-C03,B08-C05
+B08-C05,mecanica-de-rocas-geotecnia-y-estabilidad--hidrogeologia-y-presion-de-poros,B08,5,Hidrogeología y presión de poros,preliminary,curriculum/B08/C05.md,B08-C04,B08-C06
+B08-C06,mecanica-de-rocas-geotecnia-y-estabilidad--mecanismos-de-inestabilidad-de-taludes,B08,6,Mecanismos de inestabilidad de taludes,preliminary,curriculum/B08/C06.md,B08-C05,B08-C07
+B08-C07,mecanica-de-rocas-geotecnia-y-estabilidad--geotecnia-de-excavaciones-subterraneas,B08,7,Geotecnia de excavaciones subterráneas,preliminary,curriculum/B08/C07.md,B08-C06,B08-C08
+B08-C08,mecanica-de-rocas-geotecnia-y-estabilidad--sostenimiento-conceptos-y-responsabilidad-profesional,B08,8,Sostenimiento: conceptos y responsabilidad profesional,preliminary,curriculum/B08/C08.md,B08-C07,B08-C09
+B08-C09,mecanica-de-rocas-geotecnia-y-estabilidad--modelos-numericos-y-sensibilidad,B08,9,Modelos numéricos y sensibilidad,preliminary,curriculum/B08/C09.md,B08-C08,B08-C10
+B08-C10,mecanica-de-rocas-geotecnia-y-estabilidad--instrumentacion-geotecnica,B08,10,Instrumentación geotécnica,preliminary,curriculum/B08/C10.md,B08-C09,B08-C11
+B08-C11,mecanica-de-rocas-geotecnia-y-estabilidad--monitoreo-de-movimientos-y-criterios-institucionales,B08,11,Monitoreo de movimientos y criterios institucionales,preliminary,curriculum/B08/C11.md,B08-C10,B08-C12
+B08-C12,mecanica-de-rocas-geotecnia-y-estabilidad--evaluacion-de-riesgo-y-revision-independiente,B08,12,Evaluación de riesgo y revisión independiente,preliminary,curriculum/B08/C12.md,B08-C11,B09-C01
+B09-C01,diseno-y-planificacion-minera--metodos-de-explotacion-criterios-de-seleccion,B09,1,Métodos de explotación: criterios de selección,preliminary,curriculum/B09/C01.md,B08-C12,B09-C02
+B09-C02,diseno-y-planificacion-minera--mineria-a-cielo-abierto-y-subterranea,B09,2,Minería a cielo abierto y subterránea,preliminary,curriculum/B09/C02.md,B09-C01,B09-C03
+B09-C03,diseno-y-planificacion-minera--optimizacion-conceptual-de-envolventes,B09,3,Optimización conceptual de envolventes,preliminary,curriculum/B09/C03.md,B09-C02,B09-C04
+B09-C04,diseno-y-planificacion-minera--secuenciacion-de-bancos-y-fases,B09,4,Secuenciación de bancos y fases,preliminary,curriculum/B09/C04.md,B09-C03,B09-C05
+B09-C05,diseno-y-planificacion-minera--planificacion-de-desarrollo-subterraneo,B09,5,Planificación de desarrollo subterráneo,preliminary,curriculum/B09/C05.md,B09-C04,B09-C06
+B09-C06,diseno-y-planificacion-minera--dilucion-y-recuperacion-minera,B09,6,Dilución y recuperación minera,preliminary,curriculum/B09/C06.md,B09-C05,B09-C07
+B09-C07,diseno-y-planificacion-minera--capacidad-de-equipos-e-infraestructura,B09,7,Capacidad de equipos e infraestructura,preliminary,curriculum/B09/C07.md,B09-C06,B09-C08
+B09-C08,diseno-y-planificacion-minera--diseno-de-calendarios-de-produccion,B09,8,Diseño de calendarios de producción,preliminary,curriculum/B09/C08.md,B09-C07,B09-C09
+B09-C09,diseno-y-planificacion-minera--optimizacion-y-restricciones,B09,9,Optimización y restricciones,preliminary,curriculum/B09/C09.md,B09-C08,B09-C10
+B09-C10,diseno-y-planificacion-minera--planificacion-de-mediano-y-largo-plazo,B09,10,Planificación de mediano y largo plazo,preliminary,curriculum/B09/C10.md,B09-C09,B09-C11
+B09-C11,diseno-y-planificacion-minera--integracion-de-planta-mina-y-logistica,B09,11,"Integración de planta, mina y logística",preliminary,curriculum/B09/C11.md,B09-C10,B09-C12
+B09-C12,diseno-y-planificacion-minera--evaluacion-de-alternativas-y-reconciliacion,B09,12,Evaluación de alternativas y reconciliación,preliminary,curriculum/B09/C12.md,B09-C11,B09-C13
+B09-C13,diseno-y-planificacion-minera--gobernanza-de-decisiones-tecnicas,B09,13,Gobernanza de decisiones técnicas,preliminary,curriculum/B09/C13.md,B09-C12,B10-C01
+B10-C01,operaciones-a-cielo-abierto-y-mineria-superficial--ciclo-general-de-una-faena-a-cielo-abierto,B10,1,Ciclo general de una faena a cielo abierto,preliminary,curriculum/B10/C01.md,B09-C13,B10-C02
+B10-C02,operaciones-a-cielo-abierto-y-mineria-superficial--preparacion-de-terreno-y-accesos,B10,2,Preparación de terreno y accesos,preliminary,curriculum/B10/C02.md,B10-C01,B10-C03
+B10-C03,operaciones-a-cielo-abierto-y-mineria-superficial--perforacion-y-fragmentacion-principios-sin-instrucciones-de-uso-de-explosivos,B10,3,Perforación y fragmentación: principios sin instrucciones de uso de explosivos,preliminary,curriculum/B10/C03.md,B10-C02,B10-C04
+B10-C04,operaciones-a-cielo-abierto-y-mineria-superficial--carguio-y-transporte-conceptual,B10,4,Carguío y transporte conceptual,preliminary,curriculum/B10/C04.md,B10-C03,B10-C05
+B10-C05,operaciones-a-cielo-abierto-y-mineria-superficial--equipos-de-apoyo-y-funciones,B10,5,Equipos de apoyo y funciones,preliminary,curriculum/B10/C05.md,B10-C04,B10-C06
+B10-C06,operaciones-a-cielo-abierto-y-mineria-superficial--botaderos-y-manejo-de-esteril,B10,6,Botaderos y manejo de estéril,preliminary,curriculum/B10/C06.md,B10-C05,B10-C07
+B10-C07,operaciones-a-cielo-abierto-y-mineria-superficial--control-de-ley-y-clasificacion-de-material,B10,7,Control de ley y clasificación de material,preliminary,curriculum/B10/C07.md,B10-C06,B10-C08
+B10-C08,operaciones-a-cielo-abierto-y-mineria-superficial--mantenimiento-de-caminos,B10,8,Mantenimiento de caminos,preliminary,curriculum/B10/C08.md,B10-C07,B10-C09
+B10-C09,operaciones-a-cielo-abierto-y-mineria-superficial--telemetria-de-produccion,B10,9,Telemetría de producción,preliminary,curriculum/B10/C09.md,B10-C08,B10-C10
+B10-C10,operaciones-a-cielo-abierto-y-mineria-superficial--seguridad-coordinacion-y-control-de-acceso,B10,10,"Seguridad, coordinación y control de acceso",preliminary,curriculum/B10/C10.md,B10-C09,B10-C11
+B10-C11,operaciones-a-cielo-abierto-y-mineria-superficial--gestion-de-polvo-ruido-y-agua,B10,11,"Gestión de polvo, ruido y agua",preliminary,curriculum/B10/C11.md,B10-C10,B10-C12
+B10-C12,operaciones-a-cielo-abierto-y-mineria-superficial--productividad-utilizacion-y-restricciones,B10,12,"Productividad, utilización y restricciones",preliminary,curriculum/B10/C12.md,B10-C11,B11-C01
+B11-C01,mineria-subterranea-y-servicios-de-mina--metodos-de-explotacion-subterranea-y-criterios-comparativos,B11,1,Métodos de explotación subterránea y criterios comparativos,preliminary,curriculum/B11/C01.md,B10-C12,B11-C02
+B11-C02,mineria-subterranea-y-servicios-de-mina--accesos-y-desarrollo-a-nivel-conceptual,B11,2,Accesos y desarrollo a nivel conceptual,preliminary,curriculum/B11/C02.md,B11-C01,B11-C03
+B11-C03,mineria-subterranea-y-servicios-de-mina--fortificacion-y-control-geotecnico,B11,3,Fortificación y control geotécnico,preliminary,curriculum/B11/C03.md,B11-C02,B11-C04
+B11-C04,mineria-subterranea-y-servicios-de-mina--ventilacion-y-calidad-del-aire,B11,4,Ventilación y calidad del aire,preliminary,curriculum/B11/C04.md,B11-C03,B11-C05
+B11-C05,mineria-subterranea-y-servicios-de-mina--drenaje-y-bombeo,B11,5,Drenaje y bombeo,preliminary,curriculum/B11/C05.md,B11-C04,B11-C06
+B11-C06,mineria-subterranea-y-servicios-de-mina--transporte-y-manejo-de-materiales,B11,6,Transporte y manejo de materiales,preliminary,curriculum/B11/C06.md,B11-C05,B11-C07
+B11-C07,mineria-subterranea-y-servicios-de-mina--energia-y-comunicaciones-subterraneas,B11,7,Energía y comunicaciones subterráneas,preliminary,curriculum/B11/C07.md,B11-C06,B11-C08
+B11-C08,mineria-subterranea-y-servicios-de-mina--monitoreo-ambiental-y-geotecnico,B11,8,Monitoreo ambiental y geotécnico,preliminary,curriculum/B11/C08.md,B11-C07,B11-C09
+B11-C09,mineria-subterranea-y-servicios-de-mina--automatizacion-bajo-supervision,B11,9,Automatización bajo supervisión,preliminary,curriculum/B11/C09.md,B11-C08,B11-C10
+B11-C10,mineria-subterranea-y-servicios-de-mina--emergencias-y-evacuacion-segun-plan-aprobado,B11,10,Emergencias y evacuación según plan aprobado,preliminary,curriculum/B11/C10.md,B11-C09,B11-C11
+B11-C11,mineria-subterranea-y-servicios-de-mina--planificacion-y-costos,B11,11,Planificación y costos,preliminary,curriculum/B11/C11.md,B11-C10,B11-C12
+B11-C12,mineria-subterranea-y-servicios-de-mina--simulacion-de-continuidad-operacional,B11,12,Simulación de continuidad operacional,preliminary,curriculum/B11/C12.md,B11-C11,B12-C01
+B12-C01,maquinaria-equipos-y-mantenimiento--clasificacion-de-maquinaria-minera-y-su-funcion,B12,1,Clasificación de maquinaria minera y su función,preliminary,curriculum/B12/C01.md,B11-C12,B12-C02
+B12-C02,maquinaria-equipos-y-mantenimiento--principios-mecanicos-hidraulicos-y-electricos,B12,2,"Principios mecánicos, hidráulicos y eléctricos",preliminary,curriculum/B12/C02.md,B12-C01,B12-C03
+B12-C03,maquinaria-equipos-y-mantenimiento--excavadoras-cargadores-y-camiones-sistemas-funcionales,B12,3,"Excavadoras, cargadores y camiones: sistemas funcionales",preliminary,curriculum/B12/C03.md,B12-C02,B12-C04
+B12-C04,maquinaria-equipos-y-mantenimiento--equipos-de-transporte-continuo,B12,4,Equipos de transporte continuo,preliminary,curriculum/B12/C04.md,B12-C03,B12-C05
+B12-C05,maquinaria-equipos-y-mantenimiento--equipos-de-perforacion-componentes-y-riesgos,B12,5,Equipos de perforación: componentes y riesgos,preliminary,curriculum/B12/C05.md,B12-C04,B12-C06
+B12-C06,maquinaria-equipos-y-mantenimiento--sistemas-de-bombeo-y-ventilacion,B12,6,Sistemas de bombeo y ventilación,preliminary,curriculum/B12/C06.md,B12-C05,B12-C07
+B12-C07,maquinaria-equipos-y-mantenimiento--mantenimiento-preventivo-y-predictivo,B12,7,Mantenimiento preventivo y predictivo,preliminary,curriculum/B12/C07.md,B12-C06,B12-C08
+B12-C08,maquinaria-equipos-y-mantenimiento--confiabilidad-disponibilidad-y-mantenibilidad,B12,8,"Confiabilidad, disponibilidad y mantenibilidad",preliminary,curriculum/B12/C08.md,B12-C07,B12-C09
+B12-C09,maquinaria-equipos-y-mantenimiento--diagnostico-basado-en-sensores,B12,9,Diagnóstico basado en sensores,preliminary,curriculum/B12/C09.md,B12-C08,B12-C10
+B12-C10,maquinaria-equipos-y-mantenimiento--gestion-de-repuestos-y-talleres,B12,10,Gestión de repuestos y talleres,preliminary,curriculum/B12/C10.md,B12-C09,B12-C11
+B12-C11,maquinaria-equipos-y-mantenimiento--ergonomia-y-competencias-de-operacion,B12,11,Ergonomía y competencias de operación,preliminary,curriculum/B12/C11.md,B12-C10,B12-C12
+B12-C12,maquinaria-equipos-y-mantenimiento--aislamiento-de-energias-segun-procedimientos-autorizados,B12,12,Aislamiento de energías según procedimientos autorizados,preliminary,curriculum/B12/C12.md,B12-C11,B12-C13
+B12-C13,maquinaria-equipos-y-mantenimiento--gestion-digital-de-activos-y-flotas,B12,13,Gestión digital de activos y flotas,preliminary,curriculum/B12/C13.md,B12-C12,B13-C01
+B13-C01,conminucion-clasificacion-y-preparacion-de-minerales--liberacion-mineral-y-granulometria,B13,1,Liberación mineral y granulometría,preliminary,curriculum/B13/C01.md,B12-C13,B13-C02
+B13-C02,conminucion-clasificacion-y-preparacion-de-minerales--muestreo-de-corrientes-de-proceso,B13,2,Muestreo de corrientes de proceso,preliminary,curriculum/B13/C02.md,B13-C01,B13-C03
+B13-C03,conminucion-clasificacion-y-preparacion-de-minerales--trituracion-y-molienda-principios,B13,3,Trituración y molienda: principios,preliminary,curriculum/B13/C03.md,B13-C02,B13-C04
+B13-C04,conminucion-clasificacion-y-preparacion-de-minerales--clasificacion-y-separacion-por-tamano,B13,4,Clasificación y separación por tamaño,preliminary,curriculum/B13/C04.md,B13-C03,B13-C05
+B13-C05,conminucion-clasificacion-y-preparacion-de-minerales--balances-de-masa-en-circuitos,B13,5,Balances de masa en circuitos,preliminary,curriculum/B13/C05.md,B13-C04,B13-C06
+B13-C06,conminucion-clasificacion-y-preparacion-de-minerales--consumo-especifico-de-energia,B13,6,Consumo específico de energía,preliminary,curriculum/B13/C06.md,B13-C05,B13-C07
+B13-C07,conminucion-clasificacion-y-preparacion-de-minerales--desgaste-y-seleccion-conceptual-de-materiales,B13,7,Desgaste y selección conceptual de materiales,preliminary,curriculum/B13/C07.md,B13-C06,B13-C08
+B13-C08,conminucion-clasificacion-y-preparacion-de-minerales--instrumentacion-de-planta,B13,8,Instrumentación de planta,preliminary,curriculum/B13/C08.md,B13-C07,B13-C09
+B13-C09,conminucion-clasificacion-y-preparacion-de-minerales--control-avanzado-y-estabilizacion,B13,9,Control avanzado y estabilización,preliminary,curriculum/B13/C09.md,B13-C08,B13-C10
+B13-C10,conminucion-clasificacion-y-preparacion-de-minerales--optimizacion-con-restricciones,B13,10,Optimización con restricciones,preliminary,curriculum/B13/C10.md,B13-C09,B13-C11
+B13-C11,conminucion-clasificacion-y-preparacion-de-minerales--ensayos-de-laboratorio-y-escalamiento,B13,11,Ensayos de laboratorio y escalamiento,preliminary,curriculum/B13/C11.md,B13-C10,B13-C12
+B13-C12,conminucion-clasificacion-y-preparacion-de-minerales--analisis-tecnico-economico,B13,12,Análisis técnico-económico,preliminary,curriculum/B13/C12.md,B13-C11,B14-C01
+B14-C01,concentracion-y-procesamiento-mineral--separacion-por-gravedad,B14,1,Separación por gravedad,preliminary,curriculum/B14/C01.md,B13-C12,B14-C02
+B14-C02,concentracion-y-procesamiento-mineral--separacion-magnetica-y-electrostatica,B14,2,Separación magnética y electrostática,preliminary,curriculum/B14/C02.md,B14-C01,B14-C03
+B14-C03,concentracion-y-procesamiento-mineral--principios-de-flotacion-y-selectividad,B14,3,Principios de flotación y selectividad,preliminary,curriculum/B14/C03.md,B14-C02,B14-C04
+B14-C04,concentracion-y-procesamiento-mineral--quimica-superficial-y-reactivos-a-nivel-conceptual,B14,4,Química superficial y reactivos a nivel conceptual,preliminary,curriculum/B14/C04.md,B14-C03,B14-C05
+B14-C05,concentracion-y-procesamiento-mineral--celdas-y-circuitos-de-concentracion,B14,5,Celdas y circuitos de concentración,preliminary,curriculum/B14/C05.md,B14-C04,B14-C06
+B14-C06,concentracion-y-procesamiento-mineral--recuperacion-ley-y-rendimiento,B14,6,"Recuperación, ley y rendimiento",preliminary,curriculum/B14/C06.md,B14-C05,B14-C07
+B14-C07,concentracion-y-procesamiento-mineral--espesamiento-y-filtrado,B14,7,Espesamiento y filtrado,preliminary,curriculum/B14/C07.md,B14-C06,B14-C08
+B14-C08,concentracion-y-procesamiento-mineral--recirculacion-de-agua,B14,8,Recirculación de agua,preliminary,curriculum/B14/C08.md,B14-C07,B14-C09
+B14-C09,concentracion-y-procesamiento-mineral--control-de-calidad-de-concentrados,B14,9,Control de calidad de concentrados,preliminary,curriculum/B14/C09.md,B14-C08,B14-C10
+B14-C10,concentracion-y-procesamiento-mineral--balances-metalurgicos,B14,10,Balances metalúrgicos,preliminary,curriculum/B14/C10.md,B14-C09,B14-C11
+B14-C11,concentracion-y-procesamiento-mineral--pilotaje-escalamiento-y-validacion,B14,11,"Pilotaje, escalamiento y validación",preliminary,curriculum/B14/C11.md,B14-C10,B14-C12
+B14-C12,concentracion-y-procesamiento-mineral--gestion-ambiental-de-procesos,B14,12,Gestión ambiental de procesos,preliminary,curriculum/B14/C12.md,B14-C11,B15-C01
+B15-C01,hidrometalurgia-electrometalurgia-y-cobre--termodinamica-de-soluciones,B15,1,Termodinámica de soluciones,preliminary,curriculum/B15/C01.md,B14-C12,B15-C02
+B15-C02,hidrometalurgia-electrometalurgia-y-cobre--equilibrios-y-cinetica-de-lixiviacion,B15,2,Equilibrios y cinética de lixiviación,preliminary,curriculum/B15/C02.md,B15-C01,B15-C03
+B15-C03,hidrometalurgia-electrometalurgia-y-cobre--procesos-de-lixiviacion-a-nivel-conceptual,B15,3,Procesos de lixiviación a nivel conceptual,preliminary,curriculum/B15/C03.md,B15-C02,B15-C04
+B15-C04,hidrometalurgia-electrometalurgia-y-cobre--extraccion-por-solventes-y-selectividad,B15,4,Extracción por solventes y selectividad,preliminary,curriculum/B15/C04.md,B15-C03,B15-C05
+B15-C05,hidrometalurgia-electrometalurgia-y-cobre--electroobtencion-y-principios-electroquimicos,B15,5,Electroobtención y principios electroquímicos,preliminary,curriculum/B15/C05.md,B15-C04,B15-C06
+B15-C06,hidrometalurgia-electrometalurgia-y-cobre--refinacion-electrolitica,B15,6,Refinación electrolítica,preliminary,curriculum/B15/C06.md,B15-C05,B15-C07
+B15-C07,hidrometalurgia-electrometalurgia-y-cobre--diagramas-de-flujo-y-balances,B15,7,Diagramas de flujo y balances,preliminary,curriculum/B15/C07.md,B15-C06,B15-C08
+B15-C08,hidrometalurgia-electrometalurgia-y-cobre--recuperacion-de-cobre-y-otros-metales,B15,8,Recuperación de cobre y otros metales,preliminary,curriculum/B15/C08.md,B15-C07,B15-C09
+B15-C09,hidrometalurgia-electrometalurgia-y-cobre--gestion-de-agua-soluciones-y-residuos,B15,9,"Gestión de agua, soluciones y residuos",preliminary,curriculum/B15/C09.md,B15-C08,B15-C10
+B15-C10,hidrometalurgia-electrometalurgia-y-cobre--monitoreo-automatizacion-y-eficiencia,B15,10,"Monitoreo, automatización y eficiencia",preliminary,curriculum/B15/C10.md,B15-C09,B15-C11
+B15-C11,hidrometalurgia-electrometalurgia-y-cobre--control-de-riesgos-quimicos-mediante-personal-autorizado,B15,11,Control de riesgos químicos mediante personal autorizado,preliminary,curriculum/B15/C11.md,B15-C10,B15-C12
+B15-C12,hidrometalurgia-electrometalurgia-y-cobre--evaluacion-comparativa-de-rutas-de-procesamiento,B15,12,Evaluación comparativa de rutas de procesamiento,preliminary,curriculum/B15/C12.md,B15-C11,B16-C01
+B16-C01,pirometalurgia-fundicion-y-refineria--principios-termodinamicos-de-alta-temperatura,B16,1,Principios termodinámicos de alta temperatura,preliminary,curriculum/B16/C01.md,B15-C12,B16-C02
+B16-C02,pirometalurgia-fundicion-y-refineria--reacciones-de-oxidacion-y-reduccion,B16,2,Reacciones de oxidación y reducción,preliminary,curriculum/B16/C02.md,B16-C01,B16-C03
+B16-C03,pirometalurgia-fundicion-y-refineria--fusion-y-conversion-diagramas-conceptuales,B16,3,Fusión y conversión: diagramas conceptuales,preliminary,curriculum/B16/C03.md,B16-C02,B16-C04
+B16-C04,pirometalurgia-fundicion-y-refineria--separacion-de-fases-y-escorias,B16,4,Separación de fases y escorias,preliminary,curriculum/B16/C04.md,B16-C03,B16-C05
+B16-C05,pirometalurgia-fundicion-y-refineria--recuperacion-de-metales-y-subproductos,B16,5,Recuperación de metales y subproductos,preliminary,curriculum/B16/C05.md,B16-C04,B16-C06
+B16-C06,pirometalurgia-fundicion-y-refineria--refinacion-y-pureza,B16,6,Refinación y pureza,preliminary,curriculum/B16/C06.md,B16-C05,B16-C07
+B16-C07,pirometalurgia-fundicion-y-refineria--tratamiento-de-gases-y-captura-de-contaminantes,B16,7,Tratamiento de gases y captura de contaminantes,preliminary,curriculum/B16/C07.md,B16-C06,B16-C08
+B16-C08,pirometalurgia-fundicion-y-refineria--eficiencia-termica-y-recuperacion-de-calor,B16,8,Eficiencia térmica y recuperación de calor,preliminary,curriculum/B16/C08.md,B16-C07,B16-C09
+B16-C09,pirometalurgia-fundicion-y-refineria--materiales-refractarios-y-mantenimiento,B16,9,Materiales refractarios y mantenimiento,preliminary,curriculum/B16/C09.md,B16-C08,B16-C10
+B16-C10,pirometalurgia-fundicion-y-refineria--seguridad-industrial-y-exposicion-ocupacional,B16,10,Seguridad industrial y exposición ocupacional,preliminary,curriculum/B16/C10.md,B16-C09,B16-C11
+B16-C11,pirometalurgia-fundicion-y-refineria--balances-y-evaluacion-de-rutas-de-menor-emision,B16,11,Balances y evaluación de rutas de menor emisión,preliminary,curriculum/B16/C11.md,B16-C10,B17-C01
+B17-C01,litio-salares-y-minerales-criticos--geologia-e-hidrogeologia-de-salares,B17,1,Geología e hidrogeología de salares,preliminary,curriculum/B17/C01.md,B16-C11,B17-C02
+B17-C02,litio-salares-y-minerales-criticos--recursos-de-litio-en-roca-y-salmuera,B17,2,Recursos de litio en roca y salmuera,preliminary,curriculum/B17/C02.md,B17-C01,B17-C03
+B17-C03,litio-salares-y-minerales-criticos--balance-hidrico-y-ecosistemas-de-salares,B17,3,Balance hídrico y ecosistemas de salares,preliminary,curriculum/B17/C03.md,B17-C02,B17-C04
+B17-C04,litio-salares-y-minerales-criticos--metodos-de-concentracion-y-extraccion-comparacion-conceptual,B17,4,Métodos de concentración y extracción: comparación conceptual,preliminary,curriculum/B17/C04.md,B17-C03,B17-C05
+B17-C05,litio-salares-y-minerales-criticos--extraccion-directa-de-litio-y-evaluacion-de-tecnologias,B17,5,Extracción directa de litio y evaluación de tecnologías,preliminary,curriculum/B17/C05.md,B17-C04,B17-C06
+B17-C06,litio-salares-y-minerales-criticos--productos-y-especificaciones-comerciales,B17,6,Productos y especificaciones comerciales,preliminary,curriculum/B17/C06.md,B17-C05,B17-C07
+B17-C07,litio-salares-y-minerales-criticos--cadenas-de-valor-de-baterias,B17,7,Cadenas de valor de baterías,preliminary,curriculum/B17/C07.md,B17-C06,B17-C08
+B17-C08,litio-salares-y-minerales-criticos--tierras-raras-y-minerales-criticos,B17,8,Tierras raras y minerales críticos,preliminary,curriculum/B17/C08.md,B17-C07,B17-C09
+B17-C09,litio-salares-y-minerales-criticos--impactos-sobre-comunidades-y-biodiversidad,B17,9,Impactos sobre comunidades y biodiversidad,preliminary,curriculum/B17/C09.md,B17-C08,B17-C10
+B17-C10,litio-salares-y-minerales-criticos--investigacion-permisos-y-gobernanza,B17,10,"Investigación, permisos y gobernanza",preliminary,curriculum/B17/C10.md,B17-C09,B17-C11
+B17-C11,litio-salares-y-minerales-criticos--reciclaje-de-baterias-y-recuperacion-de-materiales,B17,11,Reciclaje de baterías y recuperación de materiales,preliminary,curriculum/B17/C11.md,B17-C10,B17-C12
+B17-C12,litio-salares-y-minerales-criticos--evaluacion-comparativa-de-proyectos,B17,12,Evaluación comparativa de proyectos,preliminary,curriculum/B17/C12.md,B17-C11,B18-C01
+B18-C01,mineria-no-metalica-aridos-y-materiales-industriales--clasificacion-de-minerales-industriales,B18,1,Clasificación de minerales industriales,preliminary,curriculum/B18/C01.md,B17-C12,B18-C02
+B18-C02,mineria-no-metalica-aridos-y-materiales-industriales--sales-yodo-nitratos-y-otros-recursos,B18,2,"Sales, yodo, nitratos y otros recursos",preliminary,curriculum/B18/C02.md,B18-C01,B18-C03
+B18-C03,mineria-no-metalica-aridos-y-materiales-industriales--caliza-yeso-silice-y-arcillas,B18,3,"Caliza, yeso, sílice y arcillas",preliminary,curriculum/B18/C03.md,B18-C02,B18-C04
+B18-C04,mineria-no-metalica-aridos-y-materiales-industriales--aridos-y-materiales-de-construccion,B18,4,Áridos y materiales de construcción,preliminary,curriculum/B18/C04.md,B18-C03,B18-C05
+B18-C05,mineria-no-metalica-aridos-y-materiales-industriales--caracterizacion-de-calidad-y-mercado,B18,5,Caracterización de calidad y mercado,preliminary,curriculum/B18/C05.md,B18-C04,B18-C06
+B18-C06,mineria-no-metalica-aridos-y-materiales-industriales--metodos-de-extraccion-segun-contexto,B18,6,Métodos de extracción según contexto,preliminary,curriculum/B18/C06.md,B18-C05,B18-C07
+B18-C07,mineria-no-metalica-aridos-y-materiales-industriales--procesamiento-y-clasificacion,B18,7,Procesamiento y clasificación,preliminary,curriculum/B18/C07.md,B18-C06,B18-C08
+B18-C08,mineria-no-metalica-aridos-y-materiales-industriales--control-de-polvo-y-agua,B18,8,Control de polvo y agua,preliminary,curriculum/B18/C08.md,B18-C07,B18-C09
+B18-C09,mineria-no-metalica-aridos-y-materiales-industriales--transporte-y-distribucion-regional,B18,9,Transporte y distribución regional,preliminary,curriculum/B18/C09.md,B18-C08,B18-C10
+B18-C10,mineria-no-metalica-aridos-y-materiales-industriales--economia-de-pequena-escala,B18,10,Economía de pequeña escala,preliminary,curriculum/B18/C10.md,B18-C09,B18-C11
+B18-C11,mineria-no-metalica-aridos-y-materiales-industriales--restauracion-y-cierre-de-sitios,B18,11,Restauración y cierre de sitios,preliminary,curriculum/B18/C11.md,B18-C10,B19-C01
+B19-C01,agua-hidrogeologia-y-relaves--hidrogeologia-de-acuiferos-y-cuencas,B19,1,Hidrogeología de acuíferos y cuencas,preliminary,curriculum/B19/C01.md,B18-C11,B19-C02
+B19-C02,agua-hidrogeologia-y-relaves--balance-de-agua-en-faenas,B19,2,Balance de agua en faenas,preliminary,curriculum/B19/C02.md,B19-C01,B19-C03
+B19-C03,agua-hidrogeologia-y-relaves--derechos-permisos-y-fuentes-a-verificar,B19,3,"Derechos, permisos y fuentes a verificar",preliminary,curriculum/B19/C03.md,B19-C02,B19-C04
+B19-C04,agua-hidrogeologia-y-relaves--desalinizacion-y-conduccion-de-agua,B19,4,Desalinización y conducción de agua,preliminary,curriculum/B19/C04.md,B19-C03,B19-C05
+B19-C05,agua-hidrogeologia-y-relaves--recirculacion-y-eficiencia-hidrica,B19,5,Recirculación y eficiencia hídrica,preliminary,curriculum/B19/C05.md,B19-C04,B19-C06
+B19-C06,agua-hidrogeologia-y-relaves--caracterizacion-de-relaves,B19,6,Caracterización de relaves,preliminary,curriculum/B19/C06.md,B19-C05,B19-C07
+B19-C07,agua-hidrogeologia-y-relaves--clasificacion-de-depositos-y-tecnologias,B19,7,Clasificación de depósitos y tecnologías,preliminary,curriculum/B19/C07.md,B19-C06,B19-C08
+B19-C08,agua-hidrogeologia-y-relaves--estabilidad-filtraciones-y-monitoreo,B19,8,"Estabilidad, filtraciones y monitoreo",preliminary,curriculum/B19/C08.md,B19-C07,B19-C09
+B19-C09,agua-hidrogeologia-y-relaves--gobernanza-y-gestion-de-riesgos-de-relaves,B19,9,Gobernanza y gestión de riesgos de relaves,preliminary,curriculum/B19/C09.md,B19-C08,B19-C10
+B19-C10,agua-hidrogeologia-y-relaves--aguas-de-contacto-y-drenaje-acido,B19,10,Aguas de contacto y drenaje ácido,preliminary,curriculum/B19/C10.md,B19-C09,B19-C11
+B19-C11,agua-hidrogeologia-y-relaves--tratamiento-de-aguas-y-seguimiento,B19,11,Tratamiento de aguas y seguimiento,preliminary,curriculum/B19/C11.md,B19-C10,B19-C12
+B19-C12,agua-hidrogeologia-y-relaves--planes-de-emergencia-institucionales,B19,12,Planes de emergencia institucionales,preliminary,curriculum/B19/C12.md,B19-C11,B19-C13
+B19-C13,agua-hidrogeologia-y-relaves--recuperacion-de-materiales-y-cierre,B19,13,Recuperación de materiales y cierre,preliminary,curriculum/B19/C13.md,B19-C12,B20-C01
+B20-C01,gestion-ambiental-biodiversidad-y-cierre-minero--evaluacion-de-impactos-y-linea-base,B20,1,Evaluación de impactos y línea base,preliminary,curriculum/B20/C01.md,B19-C13,B20-C02
+B20-C02,gestion-ambiental-biodiversidad-y-cierre-minero--calidad-de-aire-y-emisiones,B20,2,Calidad de aire y emisiones,preliminary,curriculum/B20/C02.md,B20-C01,B20-C03
+B20-C03,gestion-ambiental-biodiversidad-y-cierre-minero--ruido-vibraciones-y-paisaje,B20,3,"Ruido, vibraciones y paisaje",preliminary,curriculum/B20/C03.md,B20-C02,B20-C04
+B20-C04,gestion-ambiental-biodiversidad-y-cierre-minero--suelos-flora-fauna-y-habitats,B20,4,"Suelos, flora, fauna y hábitats",preliminary,curriculum/B20/C04.md,B20-C03,B20-C05
+B20-C05,gestion-ambiental-biodiversidad-y-cierre-minero--residuos-y-sustancias-peligrosas-gestion-institucional,B20,5,Residuos y sustancias peligrosas: gestión institucional,preliminary,curriculum/B20/C05.md,B20-C04,B20-C06
+B20-C06,gestion-ambiental-biodiversidad-y-cierre-minero--drenaje-acido-y-prevencion-conceptual,B20,6,Drenaje ácido y prevención conceptual,preliminary,curriculum/B20/C06.md,B20-C05,B20-C07
+B20-C07,gestion-ambiental-biodiversidad-y-cierre-minero--restauracion-y-rehabilitacion-de-areas,B20,7,Restauración y rehabilitación de áreas,preliminary,curriculum/B20/C07.md,B20-C06,B20-C08
+B20-C08,gestion-ambiental-biodiversidad-y-cierre-minero--cierre-progresivo-y-postcierre,B20,8,Cierre progresivo y postcierre,preliminary,curriculum/B20/C08.md,B20-C07,B20-C09
+B20-C09,gestion-ambiental-biodiversidad-y-cierre-minero--garantias-y-costos-de-cierre-conceptos,B20,9,Garantías y costos de cierre: conceptos,preliminary,curriculum/B20/C09.md,B20-C08,B20-C10
+B20-C10,gestion-ambiental-biodiversidad-y-cierre-minero--monitoreo-ambiental-y-datos-abiertos,B20,10,Monitoreo ambiental y datos abiertos,preliminary,curriculum/B20/C10.md,B20-C09,B20-C11
+B20-C11,gestion-ambiental-biodiversidad-y-cierre-minero--participacion-y-acuerdos-comunitarios,B20,11,Participación y acuerdos comunitarios,preliminary,curriculum/B20/C11.md,B20-C10,B20-C12
+B20-C12,gestion-ambiental-biodiversidad-y-cierre-minero--analisis-de-ciclo-de-vida-y-huella-ambiental,B20,12,Análisis de ciclo de vida y huella ambiental,preliminary,curriculum/B20/C12.md,B20-C11,B20-C13
+B20-C13,gestion-ambiental-biodiversidad-y-cierre-minero--auditoria-de-compromisos-y-medidas,B20,13,Auditoría de compromisos y medidas,preliminary,curriculum/B20/C13.md,B20-C12,B21-C01
+B21-C01,energia-electrificacion-y-descarbonizacion-minera--perfil-de-demanda-energetica-de-mina-y-planta,B21,1,Perfil de demanda energética de mina y planta,preliminary,curriculum/B21/C01.md,B20-C13,B21-C02
+B21-C02,energia-electrificacion-y-descarbonizacion-minera--eficiencia-de-molienda-y-transporte,B21,2,Eficiencia de molienda y transporte,preliminary,curriculum/B21/C02.md,B21-C01,B21-C03
+B21-C03,energia-electrificacion-y-descarbonizacion-minera--sistemas-electricos-industriales-fundamentos,B21,3,Sistemas eléctricos industriales: fundamentos,preliminary,curriculum/B21/C03.md,B21-C02,B21-C04
+B21-C04,energia-electrificacion-y-descarbonizacion-minera--electrificacion-de-flotas-y-equipos,B21,4,Electrificación de flotas y equipos,preliminary,curriculum/B21/C04.md,B21-C03,B21-C05
+B21-C05,energia-electrificacion-y-descarbonizacion-minera--energias-renovables-y-contratos-de-suministro,B21,5,Energías renovables y contratos de suministro,preliminary,curriculum/B21/C05.md,B21-C04,B21-C06
+B21-C06,energia-electrificacion-y-descarbonizacion-minera--almacenamiento-y-flexibilidad-de-demanda,B21,6,Almacenamiento y flexibilidad de demanda,preliminary,curriculum/B21/C06.md,B21-C05,B21-C07
+B21-C07,energia-electrificacion-y-descarbonizacion-minera--hidrogeno-y-alternativas-tecnologicas-comparacion,B21,7,Hidrógeno y alternativas tecnológicas: comparación,preliminary,curriculum/B21/C07.md,B21-C06,B21-C08
+B21-C08,energia-electrificacion-y-descarbonizacion-minera--recuperacion-de-calor-y-optimizacion,B21,8,Recuperación de calor y optimización,preliminary,curriculum/B21/C08.md,B21-C07,B21-C09
+B21-C09,energia-electrificacion-y-descarbonizacion-minera--inventarios-de-emisiones-directas-e-indirectas,B21,9,Inventarios de emisiones directas e indirectas,preliminary,curriculum/B21/C09.md,B21-C08,B21-C10
+B21-C10,energia-electrificacion-y-descarbonizacion-minera--plan-de-transicion-y-evaluacion-de-costos,B21,10,Plan de transición y evaluación de costos,preliminary,curriculum/B21/C10.md,B21-C09,B21-C11
+B21-C11,energia-electrificacion-y-descarbonizacion-minera--gestion-de-estabilidad-y-continuidad-de-suministro,B21,11,Gestión de estabilidad y continuidad de suministro,preliminary,curriculum/B21/C11.md,B21-C10,B22-C01
+B22-C01,seguridad-minera-higiene-industrial-y-salud-ocupacional--marco-de-gestion-preventiva-y-responsabilidades,B22,1,Marco de gestión preventiva y responsabilidades,preliminary,curriculum/B22/C01.md,B21-C11,B22-C02
+B22-C02,seguridad-minera-higiene-industrial-y-salud-ocupacional--identificacion-de-peligros-y-jerarquia-de-controles,B22,2,Identificación de peligros y jerarquía de controles,preliminary,curriculum/B22/C02.md,B22-C01,B22-C03
+B22-C03,seguridad-minera-higiene-industrial-y-salud-ocupacional--riesgos-geotecnicos-y-zonas-restringidas,B22,3,Riesgos geotécnicos y zonas restringidas,preliminary,curriculum/B22/C03.md,B22-C02,B22-C04
+B22-C04,seguridad-minera-higiene-industrial-y-salud-ocupacional--polvo-respirable-y-vigilancia-ocupacional,B22,4,Polvo respirable y vigilancia ocupacional,preliminary,curriculum/B22/C04.md,B22-C03,B22-C05
+B22-C05,seguridad-minera-higiene-industrial-y-salud-ocupacional--ruido-vibracion-y-ergonomia,B22,5,"Ruido, vibración y ergonomía",preliminary,curriculum/B22/C05.md,B22-C04,B22-C06
+B22-C06,seguridad-minera-higiene-industrial-y-salud-ocupacional--riesgos-electricos-mecanicos-y-quimicos,B22,6,"Riesgos eléctricos, mecánicos y químicos",preliminary,curriculum/B22/C06.md,B22-C05,B22-C07
+B22-C07,seguridad-minera-higiene-industrial-y-salud-ocupacional--ventilacion-y-calidad-de-aire,B22,7,Ventilación y calidad de aire,preliminary,curriculum/B22/C07.md,B22-C06,B22-C08
+B22-C08,seguridad-minera-higiene-industrial-y-salud-ocupacional--factores-humanos-fatiga-y-turnos,B22,8,"Factores humanos, fatiga y turnos",preliminary,curriculum/B22/C08.md,B22-C07,B22-C09
+B22-C09,seguridad-minera-higiene-industrial-y-salud-ocupacional--permisos-de-trabajo-y-competencias,B22,9,Permisos de trabajo y competencias,preliminary,curriculum/B22/C09.md,B22-C08,B22-C10
+B22-C10,seguridad-minera-higiene-industrial-y-salud-ocupacional--prevencion-y-coordinacion-de-emergencias,B22,10,Prevención y coordinación de emergencias,preliminary,curriculum/B22/C10.md,B22-C09,B22-C11
+B22-C11,seguridad-minera-higiene-industrial-y-salud-ocupacional--investigacion-de-incidentes-y-aprendizaje,B22,11,Investigación de incidentes y aprendizaje,preliminary,curriculum/B22/C11.md,B22-C10,B22-C12
+B22-C12,seguridad-minera-higiene-industrial-y-salud-ocupacional--cultura-de-reporte-y-mejora-continua,B22,12,Cultura de reporte y mejora continua,preliminary,curriculum/B22/C12.md,B22-C11,B23-C01
+B23-C01,logistica-suministros-y-comercializacion-minera--cadena-logistica-desde-mina-a-cliente,B23,1,Cadena logística desde mina a cliente,preliminary,curriculum/B23/C01.md,B22-C12,B23-C02
+B23-C02,logistica-suministros-y-comercializacion-minera--almacenamiento-y-trazabilidad,B23,2,Almacenamiento y trazabilidad,preliminary,curriculum/B23/C02.md,B23-C01,B23-C03
+B23-C03,logistica-suministros-y-comercializacion-minera--transporte-interno-ferroviario-y-portuario,B23,3,"Transporte interno, ferroviario y portuario",preliminary,curriculum/B23/C03.md,B23-C02,B23-C04
+B23-C04,logistica-suministros-y-comercializacion-minera--gestion-de-inventarios-y-repuestos,B23,4,Gestión de inventarios y repuestos,preliminary,curriculum/B23/C04.md,B23-C03,B23-C05
+B23-C05,logistica-suministros-y-comercializacion-minera--aseguramiento-de-calidad-comercial,B23,5,Aseguramiento de calidad comercial,preliminary,curriculum/B23/C05.md,B23-C04,B23-C06
+B23-C06,logistica-suministros-y-comercializacion-minera--contratos-y-condiciones-de-venta,B23,6,Contratos y condiciones de venta,preliminary,curriculum/B23/C06.md,B23-C05,B23-C07
+B23-C07,logistica-suministros-y-comercializacion-minera--precios-de-metales-y-riesgos-de-mercado,B23,7,Precios de metales y riesgos de mercado,preliminary,curriculum/B23/C07.md,B23-C06,B23-C08
+B23-C08,logistica-suministros-y-comercializacion-minera--exportacion-y-documentos-comerciales,B23,8,Exportación y documentos comerciales,preliminary,curriculum/B23/C08.md,B23-C07,B23-C09
+B23-C09,logistica-suministros-y-comercializacion-minera--compras-proveedores-y-contratistas,B23,9,"Compras, proveedores y contratistas",preliminary,curriculum/B23/C09.md,B23-C08,B23-C10
+B23-C10,logistica-suministros-y-comercializacion-minera--optimizacion-de-costos-y-rutas,B23,10,Optimización de costos y rutas,preliminary,curriculum/B23/C10.md,B23-C09,B23-C11
+B23-C11,logistica-suministros-y-comercializacion-minera--indicadores-de-cadena-de-suministro,B23,11,Indicadores de cadena de suministro,preliminary,curriculum/B23/C11.md,B23-C10,B23-C12
+B23-C12,logistica-suministros-y-comercializacion-minera--continuidad-y-resiliencia-logistica,B23,12,Continuidad y resiliencia logística,preliminary,curriculum/B23/C12.md,B23-C11,B24-C01
+B24-C01,economia-minera-finanzas-y-proyectos--cadenas-de-valor-y-modelos-de-negocio,B24,1,Cadenas de valor y modelos de negocio,preliminary,curriculum/B24/C01.md,B23-C12,B24-C02
+B24-C02,economia-minera-finanzas-y-proyectos--costos-operacionales-y-de-capital,B24,2,Costos operacionales y de capital,preliminary,curriculum/B24/C02.md,B24-C01,B24-C03
+B24-C03,economia-minera-finanzas-y-proyectos--valor-del-dinero-en-el-tiempo,B24,3,Valor del dinero en el tiempo,preliminary,curriculum/B24/C03.md,B24-C02,B24-C04
+B24-C04,economia-minera-finanzas-y-proyectos--flujos-descontados-y-van,B24,4,Flujos descontados y VAN,preliminary,curriculum/B24/C04.md,B24-C03,B24-C05
+B24-C05,economia-minera-finanzas-y-proyectos--tir-recuperacion-y-sensibilidad,B24,5,"TIR, recuperación y sensibilidad",preliminary,curriculum/B24/C05.md,B24-C04,B24-C06
+B24-C06,economia-minera-finanzas-y-proyectos--precios-tipos-de-cambio-y-riesgos,B24,6,"Precios, tipos de cambio y riesgos",preliminary,curriculum/B24/C06.md,B24-C05,B24-C07
+B24-C07,economia-minera-finanzas-y-proyectos--evaluacion-de-alternativas-tecnologicas,B24,7,Evaluación de alternativas tecnológicas,preliminary,curriculum/B24/C07.md,B24-C06,B24-C08
+B24-C08,economia-minera-finanzas-y-proyectos--estudios-de-prefactibilidad-y-factibilidad,B24,8,Estudios de prefactibilidad y factibilidad,preliminary,curriculum/B24/C08.md,B24-C07,B24-C09
+B24-C09,economia-minera-finanzas-y-proyectos--estimaciones-de-costos-e-incertidumbre,B24,9,Estimaciones de costos e incertidumbre,preliminary,curriculum/B24/C09.md,B24-C08,B24-C10
+B24-C10,economia-minera-finanzas-y-proyectos--gestion-de-contratos-y-proyectos,B24,10,Gestión de contratos y proyectos,preliminary,curriculum/B24/C10.md,B24-C09,B24-C11
+B24-C11,economia-minera-finanzas-y-proyectos--emprendimiento-proveedores-y-servicios-mineros,B24,11,"Emprendimiento, proveedores y servicios mineros",preliminary,curriculum/B24/C11.md,B24-C10,B24-C12
+B24-C12,economia-minera-finanzas-y-proyectos--mineria-de-pequena-escala-y-formalizacion,B24,12,Minería de pequeña escala y formalización,preliminary,curriculum/B24/C12.md,B24-C11,B24-C13
+B24-C13,economia-minera-finanzas-y-proyectos--evaluacion-social-y-ambiental-del-proyecto,B24,13,Evaluación social y ambiental del proyecto,preliminary,curriculum/B24/C13.md,B24-C12,B25-C01
+B25-C01,derecho-minero-instituciones-y-gobernanza-chilena--propiedad-minera-y-concesiones-conceptos-y-consulta-oficial,B25,1,Propiedad minera y concesiones: conceptos y consulta oficial,preliminary,curriculum/B25/C01.md,B24-C13,B25-C02
+B25-C02,derecho-minero-instituciones-y-gobernanza-chilena--instituciones-publicas-y-competencias-vigentes,B25,2,Instituciones públicas y competencias vigentes,preliminary,curriculum/B25/C02.md,B25-C01,B25-C03
+B25-C03,derecho-minero-instituciones-y-gobernanza-chilena--permisos-evaluacion-ambiental-y-fiscalizacion,B25,3,"Permisos, evaluación ambiental y fiscalización",preliminary,curriculum/B25/C03.md,B25-C02,B25-C04
+B25-C04,derecho-minero-instituciones-y-gobernanza-chilena--seguridad-minera-y-responsabilidades-laborales,B25,4,Seguridad minera y responsabilidades laborales,preliminary,curriculum/B25/C04.md,B25-C03,B25-C05
+B25-C05,derecho-minero-instituciones-y-gobernanza-chilena--derechos-de-agua-y-acceso-a-terrenos,B25,5,Derechos de agua y acceso a terrenos,preliminary,curriculum/B25/C05.md,B25-C04,B25-C06
+B25-C06,derecho-minero-instituciones-y-gobernanza-chilena--regulacion-de-relaves-y-cierre,B25,6,Regulación de relaves y cierre,preliminary,curriculum/B25/C06.md,B25-C05,B25-C07
+B25-C07,derecho-minero-instituciones-y-gobernanza-chilena--tributacion-royalty-y-obligaciones-por-verificar,B25,7,"Tributación, royalty y obligaciones por verificar",preliminary,curriculum/B25/C07.md,B25-C06,B25-C08
+B25-C08,derecho-minero-instituciones-y-gobernanza-chilena--derechos-y-participacion-de-pueblos-originarios,B25,8,Derechos y participación de pueblos originarios,preliminary,curriculum/B25/C08.md,B25-C07,B25-C09
+B25-C09,derecho-minero-instituciones-y-gobernanza-chilena--convenios-contratos-y-compras,B25,9,"Convenios, contratos y compras",preliminary,curriculum/B25/C09.md,B25-C08,B25-C10
+B25-C10,derecho-minero-instituciones-y-gobernanza-chilena--reportabilidad-de-recursos-y-reservas,B25,10,Reportabilidad de recursos y reservas,preliminary,curriculum/B25/C10.md,B25-C09,B25-C11
+B25-C11,derecho-minero-instituciones-y-gobernanza-chilena--debida-diligencia-y-anticorrupcion,B25,11,Debida diligencia y anticorrupción,preliminary,curriculum/B25/C11.md,B25-C10,B25-C12
+B25-C12,derecho-minero-instituciones-y-gobernanza-chilena--caso-juridico-con-legislacion-oficial-y-fecha-de-vigencia,B25,12,Caso jurídico con legislación oficial y fecha de vigencia,preliminary,curriculum/B25/C12.md,B25-C11,B26-C01
+B26-C01,sig-teledeteccion-y-gemelos-geologicos--cartografia-geologica-digital,B26,1,Cartografía geológica digital,preliminary,curriculum/B26/C01.md,B25-C12,B26-C02
+B26-C02,sig-teledeteccion-y-gemelos-geologicos--datos-satelitales-y-espectrales,B26,2,Datos satelitales y espectrales,preliminary,curriculum/B26/C02.md,B26-C01,B26-C03
+B26-C03,sig-teledeteccion-y-gemelos-geologicos--sig-de-restricciones-territoriales,B26,3,SIG de restricciones territoriales,preliminary,curriculum/B26/C03.md,B26-C02,B26-C04
+B26-C04,sig-teledeteccion-y-gemelos-geologicos--nubes-de-puntos-y-modelos-tridimensionales,B26,4,Nubes de puntos y modelos tridimensionales,preliminary,curriculum/B26/C04.md,B26-C03,B26-C05
+B26-C05,sig-teledeteccion-y-gemelos-geologicos--modelado-de-cuerpos-mineralizados,B26,5,Modelado de cuerpos mineralizados,preliminary,curriculum/B26/C05.md,B26-C04,B26-C06
+B26-C06,sig-teledeteccion-y-gemelos-geologicos--monitoreo-de-deformacion-por-percepcion-remota,B26,6,Monitoreo de deformación por percepción remota,preliminary,curriculum/B26/C06.md,B26-C05,B26-C07
+B26-C07,sig-teledeteccion-y-gemelos-geologicos--gemelo-geologico-y-trazabilidad-de-versiones,B26,7,Gemelo geológico y trazabilidad de versiones,preliminary,curriculum/B26/C07.md,B26-C06,B26-C08
+B26-C08,sig-teledeteccion-y-gemelos-geologicos--integracion-espacial-de-exploracion-y-produccion,B26,8,Integración espacial de exploración y producción,preliminary,curriculum/B26/C08.md,B26-C07,B26-C09
+B26-C09,sig-teledeteccion-y-gemelos-geologicos--validacion-de-modelos,B26,9,Validación de modelos,preliminary,curriculum/B26/C09.md,B26-C08,B26-C10
+B26-C10,sig-teledeteccion-y-gemelos-geologicos--visualizacion-y-comunicacion-de-incertidumbre,B26,10,Visualización y comunicación de incertidumbre,preliminary,curriculum/B26/C10.md,B26-C09,B27-C01
+B27-C01,programacion-datos-y-computacion-minera--python-y-entornos-reproducibles-con-uv,B27,1,Python y entornos reproducibles con uv,preliminary,curriculum/B27/C01.md,B26-C10,B27-C02
+B27-C02,programacion-datos-y-computacion-minera--validacion-de-datos-de-sondajes,B27,2,Validación de datos de sondajes,preliminary,curriculum/B27/C02.md,B27-C01,B27-C03
+B27-C03,programacion-datos-y-computacion-minera--pandas-y-balances-de-planta,B27,3,Pandas y balances de planta,preliminary,curriculum/B27/C03.md,B27-C02,B27-C04
+B27-C04,programacion-datos-y-computacion-minera--numpy-y-calculo-cientifico,B27,4,NumPy y cálculo científico,preliminary,curriculum/B27/C04.md,B27-C03,B27-C05
+B27-C05,programacion-datos-y-computacion-minera--modelos-espaciales-y-geoestadistica-computacional,B27,5,Modelos espaciales y geoestadística computacional,preliminary,curriculum/B27/C05.md,B27-C04,B27-C06
+B27-C06,programacion-datos-y-computacion-minera--optimizacion-de-transporte-y-planificacion,B27,6,Optimización de transporte y planificación,preliminary,curriculum/B27/C06.md,B27-C05,B27-C07
+B27-C07,programacion-datos-y-computacion-minera--series-temporales-de-sensores,B27,7,Series temporales de sensores,preliminary,curriculum/B27/C07.md,B27-C06,B27-C08
+B27-C08,programacion-datos-y-computacion-minera--sql-y-gestion-de-datos-operacionales,B27,8,SQL y gestión de datos operacionales,preliminary,curriculum/B27/C08.md,B27-C07,B27-C09
+B27-C09,programacion-datos-y-computacion-minera--visualizacion-y-tableros-tecnicos,B27,9,Visualización y tableros técnicos,preliminary,curriculum/B27/C09.md,B27-C08,B27-C10
+B27-C10,programacion-datos-y-computacion-minera--simulacion-de-eventos-discretos,B27,10,Simulación de eventos discretos,preliminary,curriculum/B27/C10.md,B27-C09,B27-C11
+B27-C11,programacion-datos-y-computacion-minera--pruebas-de-software-cientifico,B27,11,Pruebas de software científico,preliminary,curriculum/B27/C11.md,B27-C10,B27-C12
+B27-C12,programacion-datos-y-computacion-minera--publicacion-reproducible-y-metadatos,B27,12,Publicación reproducible y metadatos,preliminary,curriculum/B27/C12.md,B27-C11,B28-C01
+B28-C01,ia-automatizacion-robotica-y-mineria-digital--vision-computacional-y-caracterizacion-de-material,B28,1,Visión computacional y caracterización de material,preliminary,curriculum/B28/C01.md,B27-C12,B28-C02
+B28-C02,ia-automatizacion-robotica-y-mineria-digital--prediccion-de-recuperacion-metalurgica,B28,2,Predicción de recuperación metalúrgica,preliminary,curriculum/B28/C02.md,B28-C01,B28-C03
+B28-C03,ia-automatizacion-robotica-y-mineria-digital--mantenimiento-predictivo-de-equipos,B28,3,Mantenimiento predictivo de equipos,preliminary,curriculum/B28/C03.md,B28-C02,B28-C04
+B28-C04,ia-automatizacion-robotica-y-mineria-digital--deteccion-de-anomalias-de-proceso,B28,4,Detección de anomalías de proceso,preliminary,curriculum/B28/C04.md,B28-C03,B28-C05
+B28-C05,ia-automatizacion-robotica-y-mineria-digital--optimizacion-de-consumo-de-energia-y-agua,B28,5,Optimización de consumo de energía y agua,preliminary,curriculum/B28/C05.md,B28-C04,B28-C06
+B28-C06,ia-automatizacion-robotica-y-mineria-digital--arquitectura-scada-plc-e-historiadores-conceptos,B28,6,"Arquitectura SCADA, PLC e historiadores: conceptos",preliminary,curriculum/B28/C06.md,B28-C05,B28-C07
+B28-C07,ia-automatizacion-robotica-y-mineria-digital--robotica-y-equipos-autonomos-bajo-supervision,B28,7,Robótica y equipos autónomos bajo supervisión,preliminary,curriculum/B28/C07.md,B28-C06,B28-C08
+B28-C08,ia-automatizacion-robotica-y-mineria-digital--sensores-iot-e-integracion-ot-it,B28,8,Sensores IoT e integración OT/IT,preliminary,curriculum/B28/C08.md,B28-C07,B28-C09
+B28-C09,ia-automatizacion-robotica-y-mineria-digital--gemelos-digitales-de-planta-y-mina,B28,9,Gemelos digitales de planta y mina,preliminary,curriculum/B28/C09.md,B28-C08,B28-C10
+B28-C10,ia-automatizacion-robotica-y-mineria-digital--interoperabilidad-datos-y-calibracion,B28,10,"Interoperabilidad, datos y calibración",preliminary,curriculum/B28/C10.md,B28-C09,B28-C11
+B28-C11,ia-automatizacion-robotica-y-mineria-digital--ciberseguridad-industrial-y-resiliencia,B28,11,Ciberseguridad industrial y resiliencia,preliminary,curriculum/B28/C11.md,B28-C10,B28-C12
+B28-C12,ia-automatizacion-robotica-y-mineria-digital--limites-de-modelos-y-decision-humana,B28,12,Límites de modelos y decisión humana,preliminary,curriculum/B28/C12.md,B28-C11,B28-C13
+B28-C13,ia-automatizacion-robotica-y-mineria-digital--evaluacion-experimental-y-despliegue-controlado,B28,13,Evaluación experimental y despliegue controlado,preliminary,curriculum/B28/C13.md,B28-C12,B29-C01
+B29-C01,economia-circular-mineria-urbana-e-innovacion--flujos-de-materiales-y-circularidad,B29,1,Flujos de materiales y circularidad,preliminary,curriculum/B29/C01.md,B28-C13,B29-C02
+B29-C02,economia-circular-mineria-urbana-e-innovacion--reciclaje-de-metales-y-chatarra,B29,2,Reciclaje de metales y chatarra,preliminary,curriculum/B29/C02.md,B29-C01,B29-C03
+B29-C03,economia-circular-mineria-urbana-e-innovacion--residuos-electronicos-y-recuperacion-responsable,B29,3,Residuos electrónicos y recuperación responsable,preliminary,curriculum/B29/C03.md,B29-C02,B29-C04
+B29-C04,economia-circular-mineria-urbana-e-innovacion--reutilizacion-industrial-de-subproductos,B29,4,Reutilización industrial de subproductos,preliminary,curriculum/B29/C04.md,B29-C03,B29-C05
+B29-C05,economia-circular-mineria-urbana-e-innovacion--reprocesamiento-de-descartes-evaluacion-conceptual,B29,5,Reprocesamiento de descartes: evaluación conceptual,preliminary,curriculum/B29/C05.md,B29-C04,B29-C06
+B29-C06,economia-circular-mineria-urbana-e-innovacion--trazabilidad-de-materiales-secundarios,B29,6,Trazabilidad de materiales secundarios,preliminary,curriculum/B29/C06.md,B29-C05,B29-C07
+B29-C07,economia-circular-mineria-urbana-e-innovacion--ecodiseno-y-sustitucion-de-minerales,B29,7,Ecodiseño y sustitución de minerales,preliminary,curriculum/B29/C07.md,B29-C06,B29-C08
+B29-C08,economia-circular-mineria-urbana-e-innovacion--innovacion-de-servicios-mineros,B29,8,Innovación de servicios mineros,preliminary,curriculum/B29/C08.md,B29-C07,B29-C09
+B29-C09,economia-circular-mineria-urbana-e-innovacion--compra-responsable-y-debida-diligencia,B29,9,Compra responsable y debida diligencia,preliminary,curriculum/B29/C09.md,B29-C08,B29-C10
+B29-C10,economia-circular-mineria-urbana-e-innovacion--evaluacion-critica-de-beneficios-y-cargas,B29,10,Evaluación crítica de beneficios y cargas,preliminary,curriculum/B29/C10.md,B29-C09,B30-C01
+B30-C01,investigacion-y-proyectos-integradores-mineros--preguntas-de-investigacion-y-revision-de-literatura,B30,1,Preguntas de investigación y revisión de literatura,preliminary,curriculum/B30/C01.md,B29-C10,B30-C02
+B30-C02,investigacion-y-proyectos-integradores-mineros--diseno-experimental-y-muestreo,B30,2,Diseño experimental y muestreo,preliminary,curriculum/B30/C02.md,B30-C01,B30-C03
+B30-C03,investigacion-y-proyectos-integradores-mineros--etica-permisos-y-datos-fair,B30,3,"Ética, permisos y datos FAIR",preliminary,curriculum/B30/C03.md,B30-C02,B30-C04
+B30-C04,investigacion-y-proyectos-integradores-mineros--inferencia-incertidumbre-y-reporte,B30,4,"Inferencia, incertidumbre y reporte",preliminary,curriculum/B30/C04.md,B30-C03,B30-C05
+B30-C05,investigacion-y-proyectos-integradores-mineros--proyecto-de-identificacion-basica-de-minerales,B30,5,Proyecto de identificación básica de minerales,preliminary,curriculum/B30/C05.md,B30-C04,B30-C06
+B30-C06,investigacion-y-proyectos-integradores-mineros--proyecto-de-cartografia-geologica-con-datos-publicos,B30,6,Proyecto de cartografía geológica con datos públicos,preliminary,curriculum/B30/C06.md,B30-C05,B30-C07
+B30-C07,investigacion-y-proyectos-integradores-mineros--proyecto-de-estimacion-de-recursos-sinteticos,B30,7,Proyecto de estimación de recursos sintéticos,preliminary,curriculum/B30/C07.md,B30-C06,B30-C08
+B30-C08,investigacion-y-proyectos-integradores-mineros--proyecto-de-balance-metalurgico,B30,8,Proyecto de balance metalúrgico,preliminary,curriculum/B30/C08.md,B30-C07,B30-C09
+B30-C09,investigacion-y-proyectos-integradores-mineros--proyecto-de-mantenimiento-predictivo-con-datos-simulados,B30,9,Proyecto de mantenimiento predictivo con datos simulados,preliminary,curriculum/B30/C09.md,B30-C08,B30-C10
+B30-C10,investigacion-y-proyectos-integradores-mineros--proyecto-de-evaluacion-de-agua-y-energia,B30,10,Proyecto de evaluación de agua y energía,preliminary,curriculum/B30/C10.md,B30-C09,B30-C11
+B30-C11,investigacion-y-proyectos-integradores-mineros--proyecto-de-analisis-economico-minero,B30,11,Proyecto de análisis económico minero,preliminary,curriculum/B30/C11.md,B30-C10,B30-C12
+B30-C12,investigacion-y-proyectos-integradores-mineros--capstone-de-planificacion-operacion-y-cierre-responsable,B30,12,"Capstone de planificación, operación y cierre responsable",preliminary,curriculum/B30/C12.md,B30-C11,
