@@ -65,9 +65,13 @@ No contiene procedimientos de explosivos, acceso no autorizado, operación de ma
 - [Fuentes preliminares](docs/REFERENCIAS-PRELIMINARES.md)
 - [Gobernanza de datos y numeración](docs/GOBERNANZA-CURRICULAR.md)
 - [Hoja de ruta](docs/HOJA-DE-RUTA.md)
-- [Alcance y licencias](docs/LICENCIAS.md)
+- [Alcance y licencias](docs/LICENCIAS.md): código MIT, contenidos y datos CC BY-SA 4.0
 - [Reglas de agentes](AGENTS.md)
 
 Estado de la validación: ![Validación curricular](https://github.com/vladimiracunadev-create/integral-mining-and-mineral-resources-program/actions/workflows/validate.yml/badge.svg)
 
 Verificar integridad: `python3 scripts/validate.py`. Regenerar únicamente índices derivados: `python3 scripts/refresh_indexes.py`. No se requieren paquetes externos. Con pnpm o uv solo cuando se incorporen componentes que realmente los necesiten.
+
+## Licencia
+
+Código bajo [MIT](LICENSE-CODE.txt); contenidos educativos y datos bajo [CC BY-SA 4.0](LICENSE-CONTENT.txt). Detalles en [docs/LICENCIAS.md](docs/LICENCIAS.md).
